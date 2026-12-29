@@ -28,9 +28,9 @@ unsure about are marked `???`.
 Its columns are the Wikidata label, the Wikidata description, the name in the
 index and the Wikidata identifier.
 
-The people in that index are not in `merged.txt` yet, and the names in
-`merged.txt` are not linked yet to the identifiers in `names-biblio.yaml` and
-`wikidata.tsv`.
+That index has not been merged into `merged.txt` yet, though some of the people
+in it are there from other sources. Nor are the names in `merged.txt` linked yet
+to the identifiers in `names-biblio.yaml` and `wikidata.tsv`.
 
 This data is made available under a [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) license.
 
