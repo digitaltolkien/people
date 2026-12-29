@@ -13,13 +13,24 @@ I have initially gathered:
 The raw lists can be found in `raw-lists` (the bibliography authors extracted
 using `scripts/convert-bibl.py`)
 
-Since then, Le Dragon de Brume has produced `raw-lists/names-biblio.yaml`.
+Since then, Le Dragon de Brume has produced `raw-lists/names-biblio.yaml`, which
+gives each author in the bibliography an identifier of their own and, for some,
+their VIAF, ISNI, IdRef, Wikidata, ORCID or HAL identifiers.
 
 An initial merge was done with `scripts/merge.py` to produce `merged.txt` which
-We are manually inspecting and editing to group likely duplicates with
+we are manually inspecting and editing to group likely duplicates with
 alternative names (or, in some cases, typos).
 
-We have taken a first pass through surnames beginning with A through N.
+We have taken a first pass through all the surnames, A through Z. Names we are
+unsure about are marked `???`.
+
+`wikidata.tsv` matches people in the index to Carpenter’s Biography to Wikidata.
+Its columns are the Wikidata label, the Wikidata description, the name in the
+index and the Wikidata identifier.
+
+The people in that index are not in `merged.txt` yet, and the names in
+`merged.txt` are not linked yet to the identifiers in `names-biblio.yaml` and
+`wikidata.tsv`.
 
 This data is made available under a [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) license.
 
